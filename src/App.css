@@ -2,7 +2,7 @@
   display: grid;
   min-height: 100vh;
   grid-template-rows: auto 1fr auto;
-  grid-template-columns: 240px 1fr;
+  grid-template-columns: 320px 1fr;
   grid-template-areas:
     "header  header"
     "sidebar main"

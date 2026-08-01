@@ -7,7 +7,7 @@ import './App.css';
 export default function App() {
   const projectName = "EcoConnect";
   const projectDescription = "Plataforma web diseñada para conectar iniciativas locales de reciclaje con ciudadanos comprometidos con el medio ambiente.";
-  const technologies = ["React", "Vite", "CSS Grid", "JavaScript (ES6+)"];
+  const technologies = ["Clasificación Óptica por Inteligencia Artificial y Visión Computacional", "Reciclaje Químico (Pirólisis y Despolimerización)", "Contenedores Inteligentes y Redes IoT (Internet de las Cosas)", "Robótica Colaborativa (Cobots) de Reciclaje"];
 
   return (
     <div className="app-container">
