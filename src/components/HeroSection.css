@@ -41,11 +41,36 @@
 .hero-image-container {
   display: flex;
   justify-content: center;
+  align-items: center;
+}
+
+.hero-img-wrap {
+  position: relative;
+  display: inline-block;
+  width: min(100%, 380px);
+  max-width: 380px;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 25px;
 }
 
 .hero-img {
-  width: 100%;
-  max-width: 350px;
-  height: auto;
+  display: block;
+  width: 75%;
+  height: 100%;
   object-fit: contain;
+  border-radius: 25px;
+  clip-path: inset(0 round 25px);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+@media (min-width: 768px) {
+  .hero-img-wrap:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(2, 6, 23, 0.25);
+  }
+
+  .hero-img-wrap:active {
+    transform: translateY(-3px);
+  }
 }

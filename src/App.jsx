@@ -2,6 +2,7 @@ import Header from './components/Header';
 import Sidebar from './components/Sidebar';
 import HeroSection from './components/HeroSection';
 import heroImage from './assets/rrr.png';
+import heroImg from './assets/Reciclar.jpg';
 import './App.css';
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
           title="Soluciones Sostenibles para tu Ciudad"
           description={projectDescription}
           imageSrc={heroImage}
+          hoverImageSrc={heroImg}
         />
       </main>
       <footer className="footer">
